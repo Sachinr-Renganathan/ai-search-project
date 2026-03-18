@@ -1,0 +1,5 @@
+Java supports object oriented programming.
+Inheritance allows one class to acquire properties of another class.
+Python is widely used in machine learning.
+Machine learning is a subset of artificial intelligence.
+Vector databases store embeddings for similarity search.
